@@ -19,7 +19,6 @@ sdist/
 .workbuddy/
 
 # === 视频大文件（排除）===
-*.mp4
 *.avi
 *.mov
 *.mkv
