@@ -1,0 +1,7 @@
+wxPython
+tensorflow-cpu
+numpy
+scikit-learn
+scipy
+scikit-image
+opencv-python

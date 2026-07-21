@@ -1,0 +1,9 @@
+model_optskin.pickle：
+CLASSES_NAMES = ["0", "1","2","3","4", "5", "6", "7", "8", "9", "A","B","C","D", "E", "F", "G", "H"]
+HANDWRITE_BASE_DIR = "C:/Users/23312/Desktop/handwrite/handwrite_optskin/"
+test_rate: 0.15
+
+model_optskin_allchars.pickle:
+CLASSES_NAMES = ["0", "1","2","3","4", "5", "6", "7", "8", "9", "A","B","C","D", "E", "F", "G", "H", "西", "北", "大", "学"]
+HANDWRITE_BASE_DIR = "C:/Users/23312/Desktop/handwrite/handwrite_optical/"
+test_rate: 0.2

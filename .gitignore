@@ -1,0 +1,40 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+eggs/
+sdist/
+
+# === IDE (PyCharm) ===
+.idea/
+*.iml
+
+# === 工具/缓存目录 ===
+.codebuddy/
+.workbuddy/
+
+# === 视频大文件（排除）===
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.flv
+*.wmv
+
+# === 操作系统 ===
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === 虚拟环境 ===
+venv/
+env/
+.venv/
+
+# === 日志 ===
+*.log
